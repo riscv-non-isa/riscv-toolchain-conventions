@@ -317,16 +317,16 @@ expected to be done by their caller:
 - In libraries compatible with hardware shadow stacks, the sequences must
   contain the `+sspush+` or `+sspopchk+` instructions as used by the Zicfiss
   extension. These must be provided in objects that are correctly marked
-  (following the ABI) to denote their compatibility with the `Zicfiss` shadow
-  stack mechanism.
+  (following the psABI specification) to denote their compatibility with the
+  `Zicfiss` shadow stack mechanism.
 
 - In libraries compatible with the software shadow stack convention, the
   sequences must save or restore the value of `ra` using the software shadow
   stack pointed to by `x3`. The value of `ra` may also need to be saved to the
   conventional stack to follow the frame pointer convention. These must be
-  provided in objects that are correctly marked (following the ABI) to denote
-  their use of `x3` for the software shadow stack, and to denote their
-  compatibility with the software shadow stack convention.
+  provided in objects that are correctly marked (following the psABI
+  specification) to denote their use of `x3` for the software shadow stack, and
+  to denote their compatibility with the software shadow stack convention.
 
 === Save Restore Routine Stack Frame Layouts
 
